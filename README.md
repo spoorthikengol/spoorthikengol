@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 ISE student at JNNCE | Year 2027<br>🤖 AI/ML and Computer Vision enthusiast<br>💻 Full Stack Development<br>🌱 Open Source contributor | Preparing for GSoC 2027<br>🏆 Hackathon participant<br>📚 Learning C++, DSA and SQL
+🎓 ISE student at JNNCE | Year 2027<br>🤖 AI/ML and Computer Vision enthusiast<br>💻 Full Stack Development<br>🏆 Hackathon participant<br>📚 Learning C++, DSA and SQL
 
 
 ## 🌐 Socials:
